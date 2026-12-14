@@ -171,6 +171,11 @@ dependencies {
 
     // Media3
     implementation libs.bundles.media3
+    constraints {
+        implementation(libs.guava) {
+            because 'Media3 1.11.1 pulls Guava 33.3.1, vulnerable to GHSA-xxph-c9ww-hj94'
+        }
+    }
 
     // Image Loading
     implementation libs.coil.compose
